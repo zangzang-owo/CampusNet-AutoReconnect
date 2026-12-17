@@ -1,7 +1,7 @@
 
 # CampusNet-AutoReconnect
 
-校园网自动认证与断网重连工具
+TYNU-校园网自动认证与断网重连工具
 
 ## 1. 项目介绍
 
